@@ -2,7 +2,7 @@
 
 A biometric-style keystroke dynamics authenticator that runs entirely in the browser. Users enroll a passphrase rhythm across three repetitions and verify subsequent attempts by matching inter-key timing intervals, not just text. Built with vanilla HTML, CSS and JavaScript: no frameworks, no math libraries, no build step, no backend.
 
-**Live demo:** https://\<your-username\>.github.io/\<repo-name\>/
+**Live demo:** https://cadencelock.vercel.app/
 
 ## Screenshots
 
